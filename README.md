@@ -10,8 +10,7 @@ With **20+ successfully delivered digital projects**, we build high-performance 
 * **Name:** A.G. Deneth Mihiranga
 * **Role:** Founder, Owner & Lead Architect
 * **Expertise:** Artificial Intelligence (AI/ML), Full-Stack Web Engineering, Client-Side Encryption, Technical SEO & AI Search Optimization
-* **Official Portfolio:** https://vercel.app
-* **AI & Tech Solutions Hub:** https://vercel.app
+* **Official Portfolio:** [https://vercel.app](https://deneth-portfolio.vercel.app)
 
 ---
 
